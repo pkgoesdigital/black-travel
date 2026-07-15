@@ -1,0 +1,14 @@
+# Shopify CLI
+.shopify/
+*.shopifycloud
+.theme-check.yml.bak
+
+# Node, if theme tooling is ever added
+node_modules/
+npm-debug.log
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
